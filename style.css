@@ -1,0 +1,57 @@
+* { box-sizing: border-box }
+:root { color-scheme: dark; --ink: #fff2d9; --muted: #c8bdd1; --gold: #ffc878; --rule: #523748 }
+body { margin: 0; background: radial-gradient(ellipse at top, #241323, transparent 48rem), #090910; color: var(--ink); font: 1.07rem/1.65 system-ui, sans-serif }
+header, main, footer { width: min(100% - 2.5rem, 53rem); margin-inline: auto }
+header, nav, .brand, footer { display: flex; align-items: center; gap: 1.4rem; flex-wrap: wrap }
+header, footer { justify-content: space-between; padding: 1.4rem 0; font-size: .94rem }
+header { border-bottom: 1px solid var(--rule) }
+.brand { color: var(--ink); text-decoration: none; font: bold 1.28rem Georgia, serif; gap: .65rem }
+.brand img { border-radius: 10px }
+nav a { text-decoration-thickness: 1px }
+main { padding: 2.4rem 0 3rem; overflow-wrap: anywhere }
+a { color: var(--gold); text-underline-offset: .23em }
+a:focus-visible { outline: 3px solid #92f3ed; outline-offset: 5px }
+h1, h2 { font-family: Georgia, serif; text-wrap: balance; line-height: 1.15 }
+h1 { font-size: clamp(2.2rem, 7vw, 3.5rem); margin: .2em 0 .45em }
+h2 { font-size: 1.65rem; margin: 1.7em 0 .5em }
+p, li { max-width: 67ch; color: #e5dfe9 }
+strong { color: var(--ink) }
+section { margin-block: 2.25rem }
+.art { width: 100%; height: auto; display: block; border: 1px solid var(--rule); border-radius: 12px; margin-bottom: 2rem }
+.eyebrow { color: var(--gold); font-weight: 650; text-transform: uppercase; font-size: .83rem; letter-spacing: .14em }
+.date, footer { color: var(--muted) }
+footer { border-top: 1px solid var(--rule); padding-bottom: 3rem }
+details { padding-block: 1rem; border-top: 1px solid var(--rule) }
+summary { cursor: pointer; color: var(--gold); font-weight: 600 }
+aside { text-align: center; background: #ffdc96; color: #271818; padding: .65rem 1.2rem; font-size: .93rem; font-weight: 700 }
+@media (max-width: 32rem) {
+  header { gap: .9rem }
+  main { padding-top: 1.35rem }
+  .brand { font-size: 1.15rem }
+  body { font-size: 1rem }
+}
+@media print {
+  body, h1, h2, p, strong, li, .eyebrow, .date, footer, a { background: white; color: black }
+  header, footer, .art { display: none }
+}
+.intro { text-align:center; margin:2rem auto 3.5rem }
+.intro p { margin-inline:auto; max-width:55ch }
+.button { display:inline-block; margin-top:.5rem; padding:.65em 1.3em; background:var(--gold); color:#23101a; border-radius:6px; text-decoration:none; font-weight:700 }
+.button:hover { background:var(--ink) }
+#guide { border-top:1px solid var(--rule); padding-top:1.5rem }
+#guide-title { margin-top:0; font-size:clamp(2rem,5vw,2.8rem) }
+.steps { display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; margin:2rem auto; font-size:1rem }
+.steps img { width:100%; height:auto; display:block; border-radius:12px; border:1px solid var(--rule) }
+h3 { font:bold 1.28rem/1.3 Georgia,serif; color:var(--gold); margin:1rem 0 .5rem }
+.steps p { margin:0 }
+summary:focus-visible { outline:3px solid #92f3ed; outline-offset:4px }
+@media (max-width:44rem) {
+  .steps { grid-template-columns:1fr; gap:2rem }
+  .steps img { width:min(42%,11rem); float:left; margin-right:1rem }
+  h3 { margin-top:0 }
+  nav { gap:1rem; font-size:.9rem }
+  .eyebrow { font-size:.74rem; letter-spacing:.09em }
+}
+@media (max-width:23rem) {
+  .steps img { width:74%; float:none; margin:0 auto 1rem }
+}
